@@ -1,4 +1,3 @@
-Welcome to the BAE305_Lab4 wiki!
 part 1 
 void setup() {
   // initialize digital pin LED_BUILTIN as an output.
@@ -104,7 +103,7 @@ void loop() {
 
 # Laboratory Report for Lab 4 of BAE305 Spring 2026
 
-# Lab 4 – 
+# Lab 4 – The Brain: Microcontrollers
 
 By: Evie Hamilton and Cami Morgan
 
