@@ -96,3 +96,38 @@ void loop() {
   delay(sensorValue);                      // wait for a second
   */
 }
+
+
+
+
+
+
+# Laboratory Report for Lab 4 of BAE305 Spring 2026
+
+# Lab 4 – 
+
+By: Evie Hamilton and Cami Morgan
+
+Submitted February 23, 2026
+
+# Introduction
+
+# Materials
+
+# Methods
+
+Task: 
+
+Assembly: 
+
+Tests:
+
+# Results
+
+Task:
+
+# Discussion
+
+Discussion Question 1: 
+
+# Conclusion
