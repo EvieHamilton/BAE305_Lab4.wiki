@@ -18,7 +18,7 @@ The goal of this lab is to learn the basics of using microcontrollers. We used t
 
 Task: Blinking an LED
 
-Assembly: After attaching our breadboard and RedBoard to the base from our sparkfun kit, we connected the RedBoard to one of our computers and opened the Arduino IDE. Then we selected the Arduino UNO board and the corresponding COM port on our computer. For our circuit we connected a 330Ω resistor and an LED in series to pin 13 on the RedBoard and to ground. 
+Assembly: After attaching our breadboard and RedBoard to the base from our sparkfun kit, we connected the RedBoard to one of our computers and opened the Arduino IDE. Then we selected the Arduino UNO board and the corresponding COM port on our computer. For our circuit we connected a 330Ω resistor and a green LED in series to pin 13 on the RedBoard and to ground. 
 
 Tests: We opened the premade Blink Program in Arduino IDE and downloaded it to our Arduino. The code we used is Code 1 below. We looked over the code to see what each section should do. Then we ran it on our circuit and observed what happened. 
 
@@ -40,9 +40,31 @@ void loop() {
 
 Task: Controlling an LED with a potentiometer
 
-Assembly: 
+Assembly: Keeping the circuit from the previous task, we added a potentiometer as shown in Figure 1 below with the potentiometer connected to 5V and ground and the variable resistance pin connected to A0. 
 
-Tests:
+Tests: We ran the premade code from Arduino IDE called Analog Read Serial on our circuit. We observed if the program was running correctly and verified the Baud Rate. Then we changed the code to set the blinking time as the value of the potentiometer. This can be seen below in Code 2 where we put sensorValue, which has the values from the potentiometer, into the delay() in our loop, which controls the blinking time.
+
+**Code 2. Potentiometer with LED**
+
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  pinMode(LED_BUILTIN, OUTPUT);
+  Serial.begin(9600);
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+  // read the input on analog pin 0:
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  Serial.println(sensorValue); 
+  
+  digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
+  delay(sensorValue);                      // wait for a second
+  digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
+  delay(sensorValue);                      // wait for a second
+}
+
 
 Task: Controlling an LED with a photoresistor
 
@@ -61,6 +83,11 @@ Tests:
 
 Task: 
 
+Task: 
+
+Task: 
+
+Task: 
 
 # Discussion
 
