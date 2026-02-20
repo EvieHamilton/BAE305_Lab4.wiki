@@ -42,6 +42,9 @@ Task: Controlling an LED with a potentiometer
 
 Assembly: Keeping the circuit from the previous task, we added a potentiometer as shown in Figure 1 below with the potentiometer connected to 5V and ground and the variable resistance pin connected to A0. 
 
+![IMG_4829](https://github.com/user-attachments/assets/569472eb-2a44-44ca-b69c-d168a6ad06fa)
+_Figure 1._
+
 Tests: We ran the premade code from Arduino IDE called Analog Read Serial on our circuit. We observed if the program was running correctly and verified the Baud Rate. Then we changed the code to set the blinking time as the value of the potentiometer. This can be seen below in Code 2 where we put sensorValue, which has the values from the potentiometer, into the delay() in our loop, which controls the blinking time.
 
 **Code 2. Potentiometer with LED**
@@ -68,9 +71,45 @@ void loop() {
 
 Task: Controlling an LED with a photoresistor
 
-Assembly: 
+Assembly: Using the same circuit, we replaced the potentiometer with a photoresistor and 10 kΩ in series, and the analog input is connected to the node between the photoresistor and 10 kΩ resistor, as seen in Figure 2.
 
-Tests:
+![IMG_6735](https://github.com/user-attachments/assets/72797c1f-916c-4567-945c-deb891e11e8b)
+_Figure 2._
+
+Tests: We used Code 2 from the previous task and added an if else statement that makes the LED turn on when the brightness on the photoresistor is below a certain level. This can be seen in Code 3.
+
+**Code 3. Photoresistor with LED**
+
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  pinMode(LED_BUILTIN, OUTPUT);
+  Serial.begin(9600);
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+  // read the input on analog pin 0:
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  Serial.println(sensorValue);
+  
+
+  if(sensorValue < 100) {
+  delay(1);  // delay in between reads for stability
+  digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
+  delay(1000);                      // wait for a second
+  digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
+  delay(10); 
+//run if true
+} else{
+  delay(1);  // delay in between reads for stability
+  digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
+  delay(sensorValue);                      // wait for a second
+  digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
+  delay(sensorValue);
+//run if false
+}
+}
 
 Task: LED dimmer using PWM
 
