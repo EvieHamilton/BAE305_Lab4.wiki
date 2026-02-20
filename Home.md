@@ -71,7 +71,7 @@ void loop() {
 
 Task: Controlling an LED with a photoresistor
 
-Assembly: Using the same circuit, we replaced the potentiometer with a photoresistor and 10 kΩ in series, and the analog input is connected to the node between the photoresistor and 10 kΩ resistor, as seen in Figure 2.
+Assembly: Taking the circuit from the previous task, we replaced the potentiometer with a photoresistor and 10 kΩ in series, and the analog input is connected to the node between the photoresistor and 10 kΩ resistor, as seen in Figure 2.
 
 ![IMG_6735](https://github.com/user-attachments/assets/72797c1f-916c-4567-945c-deb891e11e8b)
 _Figure 2._
@@ -113,7 +113,7 @@ void loop() {
 
 Task: LED dimmer using PWM
 
-Assembly: 
+Assembly: We used the same circuit with the potentiometer from the second task, so the same circuit seen in Figure 1, except we
 
 Tests:
 
