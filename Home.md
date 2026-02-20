@@ -12,7 +12,19 @@ The goal of this lab is to learn the basics of using microcontrollers. We used t
 
 # Materials
 
+• A Computer running Arduino IDE
 
+• 330Ω and 10kΩ resistor
+
+• RedBoard and Breadboard
+
+• Photoresistor
+
+• An LED
+
+• 10 kΩ potentiometer
+
+• An oscilloscope
 
 # Methods
 
