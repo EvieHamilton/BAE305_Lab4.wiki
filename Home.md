@@ -76,7 +76,7 @@ Assembly: Using the same circuit, we replaced the potentiometer with a photoresi
 ![IMG_6735](https://github.com/user-attachments/assets/72797c1f-916c-4567-945c-deb891e11e8b)
 _Figure 2._
 
-Tests: We used Code 2 from the previous task and added an if else statement that makes the LED turn on when the brightness on the photoresistor is below a certain level. This can be seen in Code 3.
+Tests: First, we found the maximum and minimum analog values for the photoresistor by shining light and covering up the photoresistor. Then we used Code 2 from the previous task and added an if else statement that makes the LED turn on when the brightness on the photoresistor is below a certain level based on our minimum and maximum values. This can be seen in Code 3.
 
 **Code 3. Photoresistor with LED**
 
