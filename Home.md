@@ -113,9 +113,35 @@ void loop() {
 
 Task: LED dimmer using PWM
 
-Assembly: We used the same circuit with the potentiometer from the second task, so the same circuit seen in Figure 1, except we
+Assembly: We used the same circuit with the potentiometer from the second task, so the same circuit seen in Figure 1, except we changed the pin connected to the LED to pin ~11 which is PWM capable. 
 
-Tests:
+![IMG_6741](https://github.com/user-attachments/assets/bfbaaeed-a278-475c-a41b-dce8f5d10e96)
+_Figure 3._
+
+Tests: We read the voltage value from the potentiometer and edited our code to have a map() function that includes high and low voltage values as seen in Code 4 below. We also added the analogwrite() function, which writes the mapped value to the ~11 LED pin. Finally, we connected the oscilloscope to the LED as shown in Figure 3 and observed what happens to the signal or oscilloscope graph and the LED brightness when we turn the potentiometer knob.
+
+**Code 4. PWD with LED**
+
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  pinMode(LED_BUILTIN, OUTPUT);
+  Serial.begin(9600);
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+  // read the input on analog pin 0:
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  Serial.println(sensorValue); 
+  int mappedvalue = map(sensorValue, 0, 1023, 0, 255);
+  analogWrite(11, mappedvalue);
+  /*digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
+  delay(sensorValue);                      // wait for a second
+  digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
+  delay(sensorValue);                      // wait for a second
+  */
+}
 
 
 # Results
@@ -246,36 +272,3 @@ void loop() {
 }
 
 
-
-
-
-
-# Laboratory Report for Lab 4 of BAE305 Spring 2026
-
-# Lab 4 – The Brain: Microcontrollers
-
-By: Evie Hamilton and Cami Morgan
-
-Submitted February 23, 2026
-
-# Introduction
-
-# Materials
-
-# Methods
-
-Task: 
-
-Assembly: 
-
-Tests:
-
-# Results
-
-Task:
-
-# Discussion
-
-Discussion Question 1: 
-
-# Conclusion
