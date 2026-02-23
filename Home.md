@@ -130,7 +130,7 @@ Task: LED dimmer using PWM
 Assembly: We used the same circuit with the potentiometer from the second task, so the same circuit seen in Figure 1, except we changed the pin connected to the LED to pin ~11 which is PWM capable. 
 
 ![IMG_6741](https://github.com/user-attachments/assets/bfbaaeed-a278-475c-a41b-dce8f5d10e96)
-_Figure 3._
+_Figure 3. Circuit with 330Ω resistor, green LED, and potentiometer, connected to the Oscilloscope to observe LED brightnesswhen potentiometer knob is turned_
 
 Tests: We read the voltage value from the potentiometer and edited our code to have a map() function that includes high and low voltage values as seen in Code 4 below. We also added the analogwrite() function, which writes the mapped value to the ~11 LED pin. Finally, we connected the oscilloscope to the LED as shown in Figure 3 and observed what happens to the signal or oscilloscope graph and the LED brightness when we turn the potentiometer knob.
 
