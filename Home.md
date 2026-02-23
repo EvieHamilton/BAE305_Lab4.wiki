@@ -52,11 +52,11 @@ void loop() {
 
 Task: Controlling an LED with a potentiometer
 
-Assembly: Keeping the circuit from the previous task, we added a potentiometer as shown in Figure 1 below with the potentiometer connected to 5V and ground and the variable resistance pin connected to A0. 
+Assembly: Keeping the circuit from the previous task, we added a potentiometer as shown in Figure 1 below with the potentiometer connected to 5V and ground and the variable resistance pin connected to A0.
 
 ![IMG_4829](https://github.com/user-attachments/assets/569472eb-2a44-44ca-b69c-d168a6ad06fa)
 
-_Figure 1. Circuit with potentiometer and variable resistance pin connected to A0_
+_Figure 1. Circuit with 330Ω resistor, green LED, and potentiometer_
 
 Tests: We ran the premade code from Arduino IDE called Analog Read Serial on our circuit. We observed if the program was running correctly and verified the Baud Rate. Then we changed the code to set the blinking time as the value of the potentiometer. This can be seen below in Code 2 where we put sensorValue, which has the values from the potentiometer, into the delay() in our loop, which controls the blinking time.
 
@@ -87,7 +87,8 @@ Task: Controlling an LED with a photoresistor
 Assembly: Taking the circuit from the previous task, we replaced the potentiometer with a photoresistor and 10 kΩ in series, and the analog input is connected to the node between the photoresistor and 10 kΩ resistor, as seen in Figure 2.
 
 ![IMG_6735](https://github.com/user-attachments/assets/72797c1f-916c-4567-945c-deb891e11e8b)
-_Figure 2._
+
+_Figure 2. Circuit with photoresistor, 10 kΩ_
 
 Tests: First, we found the maximum and minimum analog values for the photoresistor by shining light and covering up the photoresistor. Then we used Code 2 from the previous task and added an if else statement that makes the LED turn on when the brightness on the photoresistor is below a certain level based on our minimum and maximum values. This can be seen in Code 3.
 
