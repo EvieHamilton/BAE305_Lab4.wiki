@@ -162,7 +162,7 @@ void loop() {
 
 Task: Blinking an LED
 
-Results: 
+Results: For this task, we opened the premade Blink program in Arduino IDE to use to control the blinking of the LED. After observing what happened, we noticed the LED was blinking with a delay. This is due to the value 1000 contained within our delay() functions within Code 1 above. After we changed the values to be 10 and 1000 respectively, we observed constant illumination from the LED, 
 
 Task: Controlling an LED with a potentiometer
 
