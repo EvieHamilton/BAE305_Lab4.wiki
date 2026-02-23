@@ -55,7 +55,8 @@ Task: Controlling an LED with a potentiometer
 Assembly: Keeping the circuit from the previous task, we added a potentiometer as shown in Figure 1 below with the potentiometer connected to 5V and ground and the variable resistance pin connected to A0. 
 
 ![IMG_4829](https://github.com/user-attachments/assets/569472eb-2a44-44ca-b69c-d168a6ad06fa)
-_Figure 1. Circuit with an added potentiometer connected to 5V and ground, variable resistance pin connected to A0_
+
+_Figure 1. Circuit with potentiometer and variable resistance pin connected to A0_
 
 Tests: We ran the premade code from Arduino IDE called Analog Read Serial on our circuit. We observed if the program was running correctly and verified the Baud Rate. Then we changed the code to set the blinking time as the value of the potentiometer. This can be seen below in Code 2 where we put sensorValue, which has the values from the potentiometer, into the delay() in our loop, which controls the blinking time.
 
