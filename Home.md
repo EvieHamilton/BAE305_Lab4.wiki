@@ -4,7 +4,7 @@
 
 By: Evie Hamilton and Cami Morgan
 
-Submitted February 22, 2026
+Submitted February 23, 2026
 
 # Introduction
 
@@ -30,7 +30,7 @@ The goal of this lab is to learn the basics of using microcontrollers. We used t
 
 Task: Blinking an LED
 
-Assembly: After attaching our breadboard and RedBoard to the base from our sparkfun kit, we connected the RedBoard to one of our computers and opened the Arduino IDE. Then we selected the Arduino UNO board and the corresponding COM port on our computer. For our circuit we connected a 330Ω resistor and a green LED in series to pin 13 on the RedBoard and to ground. 
+Assembly: After attaching our breadboard and RedBoard to the base from our SparkFun kit, we connected the RedBoard to one of our computers and opened the Arduino IDE. Then we selected the Arduino UNO board and the corresponding COM port on our computer. For our circuit we connected a 330Ω resistor and a green LED in series to pin 13 on the RedBoard and to ground. 
 
 Tests: We opened the premade Blink Program in Arduino IDE and downloaded it to our Arduino. The code we used is Code 1 below. We looked over the code to see what each section should do. Then we ran it on our circuit and observed what happened. 
 
@@ -130,7 +130,7 @@ Task: LED dimmer using PWM
 Assembly: We used the same circuit with the potentiometer from the second task, so the same circuit seen in Figure 1, except we changed the pin connected to the LED to pin ~11 which is PWM capable. 
 
 ![IMG_6741](https://github.com/user-attachments/assets/bfbaaeed-a278-475c-a41b-dce8f5d10e96)
-_Figure 3. Circuit with 330Ω resistor, green LED, and potentiometer, connected to the Oscilloscope to observe LED brightnesswhen potentiometer knob is turned_
+_Figure 3. Circuit with 330Ω resistor, green LED, and potentiometer, connected to the Oscilloscope to observe LED brightness when potentiometer knob is turned_
 
 Tests: We read the voltage value from the potentiometer and edited our code to have a map() function that includes high and low voltage values as seen in Code 4 below. We also added the analogwrite() function, which writes the mapped value to the ~11 LED pin. Finally, we connected the oscilloscope to the LED as shown in Figure 3 and observed what happens to the signal or oscilloscope graph and the LED brightness when we turn the potentiometer knob.
 
@@ -160,16 +160,26 @@ void loop() {
 
 # Results
 
-Task: 
+Task: Blinking an LED
 
-Task: 
+Task: Controlling an LED with a potentiometer
 
-Task: 
+Task: Controlling an LED with a photoresistor
 
-Task: 
+Task: LED dimmer using PWM
 
 # Discussion
 
+Discussion Question 1: Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions)
+until the LED just stops blinking—that is until the light is still blinking but appears to stay constantly
+illuminated. What is the value of your delay now? What field may this “persistence of vision” play a greater role in?
+
+Discussion Question 2: What is the difference between an analog and a digital signal? In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal? What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED
+blinking time?
+
+Discussion Question 3: Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?
+
+Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.
 
 
 # Conclusion
