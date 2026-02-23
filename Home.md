@@ -162,6 +162,8 @@ void loop() {
 
 Task: Blinking an LED
 
+Results: 
+
 Task: Controlling an LED with a potentiometer
 
 Task: Controlling an LED with a photoresistor
@@ -183,3 +185,5 @@ Discussion Question 4: Connect the oscilloscope to the LED pin and observe and r
 
 
 # Conclusion
+
+here!!
