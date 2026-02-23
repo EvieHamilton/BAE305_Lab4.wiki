@@ -88,7 +88,7 @@ Assembly: Taking the circuit from the previous task, we replaced the potentiomet
 
 ![IMG_6735](https://github.com/user-attachments/assets/72797c1f-916c-4567-945c-deb891e11e8b)
 
-_Figure 2. Circuit with photoresistor, 10 kΩ_
+_Figure 2. Circuit with photoresistor, green LED, and 10 kΩ resistor_
 
 Tests: First, we found the maximum and minimum analog values for the photoresistor by shining light and covering up the photoresistor. Then we used Code 2 from the previous task and added an if else statement that makes the LED turn on when the brightness on the photoresistor is below a certain level based on our minimum and maximum values. This can be seen in Code 3.
 
