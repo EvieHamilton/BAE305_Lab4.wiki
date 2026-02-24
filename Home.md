@@ -28,7 +28,7 @@ The goal of this lab is to learn the basics of using microcontrollers. We used t
 
 # Methods
 
-Task: Blinking an LED
+**Task:** Blinking an LED
 
 Assembly: After attaching our breadboard and RedBoard to the base from our SparkFun kit, we connected the RedBoard to one of our computers and opened the Arduino IDE. Then we selected the Arduino UNO board and the corresponding COM port on our computer. For our circuit we connected a 330Ω resistor and a green LED in series to pin 13 on the RedBoard and to ground. 
 
