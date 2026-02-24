@@ -195,7 +195,7 @@ The difference between an analog and digital signal is that an analog signal is 
 
 Discussion Question 3: Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?
 
-No, the LED does not turn on immediately after blocking the light, nor does it turn off immediately after removing the object from the light. This is due to the Serial Monitor Refresh rate. This dictates how fast the circuit will reread input values to determine the actions of the circuit.
+No, the LED does not turn on immediately after blocking the light, nor does it turn off immediately after removing the object from the light. This is due to the Serial Monitor Refresh rate. This dictates how often the circuit will reread input values to determine the actions of the circuit.
 
 Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.
 
