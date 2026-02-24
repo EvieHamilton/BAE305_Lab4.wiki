@@ -178,13 +178,11 @@ _Figure 4. Covering the photoresistor to obtain a minimum value for our "flashli
 
 Task: LED dimmer using PWM
 
-This task required us to connect the oscilloscope to the circuit, shown in Figure 3 above. We also reintroduced the potentiometer to the circuit, reusing the circuit from part 2 of the lab. 
+This task required us to connect the oscilloscope to the circuit, shown in Figure 3 above. We also reintroduced the potentiometer to the circuit, reusing the circuit from part 2 of the lab. As we moved the potentiometer, it increased the length of the maximum and minimum voltage values on the oscilloscope, and created a smooth dimmer switch for the LED.
 
 ![IMG_5](https://github.com/user-attachments/assets/182741a0-3845-4c1d-85d0-ee53071725f5)
 
 _Figure 5. Oscilloscope depiction of the circuit with the LED and potentiometer_
-
-We read the voltage value from the potentiometer and edited our code to have a map() function that includes high and low voltage values as seen in Code 4 below. We also added the analogwrite() function, which writes the mapped value to the ~11 LED pin. Finally, we connected the oscilloscope to the LED as shown in Figure 3 and observed what happens to the signal or oscilloscope graph and the LED brightness when we turn the potentiometer knob.
 
 # Discussion
 
@@ -202,9 +200,13 @@ No, the LED does not turn on immediately after blocking the light, nor does it t
 
 Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.
 
-----
-
+The oscilloscope displayed a square wave, with essentially two voltage values observed (high and low). The length for which these voltage values were experienced changed as the potentiometer dial was moved. In addition, the LED would gradually brighten or dim depending on the direction the potentiometer was turned.
 
 # Conclusion
 
-here!!
+From this lab, we learned the basics of using microcontrollers, utilizing both a potentiometer and a photoresistor to control the light output of our LED. We learned to troubleshoot premade code from Arduino IDE to function the specific ways we wanted it to for this lab. We learned about how certain lines of code affected the physical circuit as we changed the code from task to task. In addition, this lab also allowed us to become even more proficient at building physical circuits based on written descriptions and given schematics. The most important takeaways for this lab were learning how the circuit changed according to the specific code we ran from Arduino IDE, as well as 
+
+
+
+
+
