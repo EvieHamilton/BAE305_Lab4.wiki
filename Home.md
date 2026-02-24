@@ -172,13 +172,13 @@ Task: Controlling an LED with a photoresistor
 
 After adding an if else statement to the previous task's code allowed us to tell the LED to turn on only when the photoresistor is below a small value, essentially creating a flashlight. We were able to do this by testing the maximum and minimum values the photoresistor would pick up and then output to us from our code. We tested this by covering the photoresistor with a sweatshirt sleeve (for minimum values) and shining a flashlight directly onto the photoresistor (for maximum values). 
 
-irst, we found the maximum and minimum analog values for the photoresistor by shining light and covering up the photoresistor. Then we used Code 2 from the previous task and added an if else statement that makes the LED turn on when the brightness on the photoresistor is below a certain level based on our minimum and maximum values. This can be seen in Code 3.
-
 ![IMG_4](https://github.com/user-attachments/assets/7752ca1a-afea-4e86-8087-889b5a5a1269)
 
-_Figure 4. _
+_Figure 4. Covering the photoresistor to obtain a minimum value for our "flashlight"_
 
 Task: LED dimmer using PWM
+
+here
 
 # Discussion
 
