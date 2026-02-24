@@ -162,26 +162,35 @@ void loop() {
 
 Task: Blinking an LED
 
-Results: For this task, we opened the premade Blink program in Arduino IDE to use to control the blinking of the LED. After observing what happened, we noticed the LED was blinking with a delay. This is due to the value 1000 contained within our delay() functions within Code 1 above. After we changed the values to be 10 and 1000 respectively, we observed constant illumination from the LED, 
+For this task, we opened the premade Blink program in Arduino IDE to use to control the blinking of the LED. After observing what happened, we noticed the LED was blinking with a delay. This is due to the value 1000 contained within our delay() functions within Code 1 above. After we changed the delay values after providing high and low voltages to the circuit to be 10 and 1000 respectively, we observed constant illumination from the LED. This was only observed, however, as the LED did turn off for a very short period of time which was almost undetectable by the human eye.
 
 Task: Controlling an LED with a potentiometer
 
+We ran the code from the premade Analog Read Serial on Arduino IDE for our circuit. We inserted some code from the previous task, which is the blink LED code. Arduino IDE outputted the current Baud Rate with the circuit. In our code for this task, we adjusted the blinking time of the LED to be the value on the potentiometer. This meant that when we turned the knob, the speed of the LED blinking would change in result. 
+
 Task: Controlling an LED with a photoresistor
+
+irst, we found the maximum and minimum analog values for the photoresistor by shining light and covering up the photoresistor. Then we used Code 2 from the previous task and added an if else statement that makes the LED turn on when the brightness on the photoresistor is below a certain level based on our minimum and maximum values. This can be seen in Code 3.
 
 Task: LED dimmer using PWM
 
 # Discussion
 
-Discussion Question 1: Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions)
-until the LED just stops blinking—that is until the light is still blinking but appears to stay constantly
-illuminated. What is the value of your delay now? What field may this “persistence of vision” play a greater role in?
+Discussion Question 1: Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions) until the LED just stops blinking—that is until the light is still blinking but appears to stay constantly illuminated. What is the value of your delay now? What field may this “persistence of vision” play a greater role in?
 
-Discussion Question 2: What is the difference between an analog and a digital signal? In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal? What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED
-blinking time?
+The values for our delay were 1000 and 10 for the high and low voltages, respectively. Though the low voltage delay time was not 0, it appeared to us as though the LED was constantly illuminated without ever turning off. We can see through the code that this is not true, but there is a "persistence of vision" (which is an optical illusion where the visual perception of an object does not stop even though that light is not entering the eye anymore). Our eyes cannot tell that the LED is still blinking due to the extremely small amount of time in between blinks. 
+
+Discussion Question 2: What is the difference between an analog and a digital signal? In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal? What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?
+
+The difference between an analog and digital signal is that an analog signal is smooth and continuous, and a digital signal is discrete and does not vary smoothly with time. Some examples of an analog signal are microwaves, speakers, watches, and clocks. The two states which can be conveyed by a digital signal are On and Off. As we move the potentiometer to control the LED blinking time, the Serial Monitor Refresh rate does not change. 
 
 Discussion Question 3: Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?
 
+
+
 Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.
+
+----
 
 
 # Conclusion
