@@ -178,10 +178,13 @@ _Figure 4. Covering the photoresistor to obtain a minimum value for our "flashli
 
 Task: LED dimmer using PWM
 
-We
+This task required us to connect the oscilloscope to the circuit, shown in Figure 3 above. We also reintroduced the potentiometer to the circuit, reusing the circuit from part 2 of the lab. 
 
+![IMG_5](https://github.com/user-attachments/assets/182741a0-3845-4c1d-85d0-ee53071725f5)
 
+_Figure 5. Oscilloscope depiction of the circuit with the LED and potentiometer_
 
+We read the voltage value from the potentiometer and edited our code to have a map() function that includes high and low voltage values as seen in Code 4 below. We also added the analogwrite() function, which writes the mapped value to the ~11 LED pin. Finally, we connected the oscilloscope to the LED as shown in Figure 3 and observed what happens to the signal or oscilloscope graph and the LED brightness when we turn the potentiometer knob.
 
 # Discussion
 
