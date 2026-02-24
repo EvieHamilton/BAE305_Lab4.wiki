@@ -204,9 +204,4 @@ The oscilloscope displayed a square wave, with essentially two voltage values ob
 
 # Conclusion
 
-From this lab, we learned the basics of using microcontrollers, utilizing both a potentiometer and a photoresistor to control the light output of our LED. We learned to troubleshoot premade code from Arduino IDE to function the specific ways we wanted it to for this lab. We learned about how certain lines of code affected the physical circuit as we changed the code from task to task. In addition, this lab also allowed us to become even more proficient at building physical circuits based on written descriptions and given schematics. The most important takeaways for this lab were learning how the circuit changed according to the specific code we ran from Arduino IDE, as well as 
-
-
-
-
-
+From this lab, we learned the basics of using microcontrollers, utilizing both a potentiometer and a photoresistor to control the light output of our LED. We learned to troubleshoot premade code from Arduino IDE to function the specific ways we wanted it to for this lab. We also learned about how certain lines of code affect the physical circuit as we changed the code from task to task. In addition, this lab also allowed us to become even more proficient at building physical circuits based on written descriptions and given schematics.
